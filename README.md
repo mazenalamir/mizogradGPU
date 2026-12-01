@@ -29,7 +29,7 @@ If you use this work, please cite it as follows.
   title  = {Parallel implementation of a unified stochastic optimization algorithm},
   year   = {2026},
   note   = {HAL preprint, hal-05888641},
-  url    = {https://hal.science/hal-hal-05888641}
+  url    = {https://hal.science/hal-05888641}
 }
 ```
 
